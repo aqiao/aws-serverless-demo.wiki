@@ -18,6 +18,7 @@ A brief lookback on cloud compute evolution
 <div align=center> 
 <img src='https://github.com/aqiao/aws-serverless-demo/blob/main/resouces/aws-demo-serverless-evolution.png' alt='cloud compute evolution'/>
 </div>
+Reference: https://saasmetrics.co/iaas-paas-faas-saas-understanding-the-cloud-computing-pyramid/
 
 **Strengths**
 
@@ -52,5 +53,17 @@ for this demo I created IAM account `developer` and `https://github.com/aqiao/aw
 > Note: Please DO NOT expose access key and secret key on configuration file like `application.properties` or `application.yml`, or AWS will restrict your IAM account permission.
 
 ![credential](https://github.com/aqiao/aws-serverless-demo/blob/main/resouces/credentials.png)
+
+After performing above two steps, I created `developer` as IAM account, and `https://github.com/aqiao/aws-serverless-demo` as git repo
+
+### Upload web static resources via AWS Amplify
+AWS Amplify is a set of tools and services that can be used together or on their own, to help front-end web and mobile developers build scalable full stack applications, powered by AWS. With Amplify, you can configure app backends and connect your app in minutes, deploy static web apps in a few clicks, and easily manage app content outside the AWS console.
+
+Amplify supports popular web frameworks including JavaScript, React, Angular, Vue, Next.js, and mobile platforms including Android, iOS, React Native, Ionic, Flutter. Get to market faster with AWS Amplify.
+
+How it works
+1 Create App
+Open amplify console and create app, then select the web file source. In my case, i choose git repo
+![amplify-1](https://github.com/aqiao/aws-serverless-demo/blob/main/resouces/amplify-1.png)
 
 ## 部署
