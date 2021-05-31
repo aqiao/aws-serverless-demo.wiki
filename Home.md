@@ -215,10 +215,17 @@ find begin with
 ```
 In my case ,the lambda function is `autocomplete`
 ### Proxy Layer
-API gateway
+API gateway is running as proxy layer
 During create API gateway for restapi, DO remember enable CORS, or the Ajax request will be blocked
+![api gate 1](https://github.com/aqiao/aws-serverless-demo/blob/main/resouces/api-gw-1.png)
+
+![api-gateway-2](https://github.com/aqiao/aws-serverless-demo/blob/main/resouces/api-gw-2.png)
+
+![api gateway -3](https://github.com/aqiao/aws-serverless-demo/blob/main/resouces/api-gw-3.png)
 
 
+## Final result
+https://main.d2sujkt3dzw7ch.amplifyapp.com/
 
-
+![final effect](https://github.com/aqiao/aws-serverless-demo/blob/main/resouces/final-effect.png)
 
